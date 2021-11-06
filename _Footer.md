@@ -28,6 +28,8 @@
    </tr>
 </table>
 
+<!--
 <a href="">Ver demo</a>
+-->
 </div>
 
