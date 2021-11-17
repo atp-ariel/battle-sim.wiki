@@ -16,14 +16,14 @@
             <br/>
             Carlos Toledo Silva
             <br/>
-            🤔📝
+            🧑‍💻🤔📝
        </td>
        <td align="center">
             <a href="https://github.com/ArielTriana"><img height='60' src="https://images.weserv.nl/?url=avatars.githubusercontent.com/u/61637781?v=4&h=300&w=300&fit=cover&mask=circle"/></a>
             <br/>
             Ariel Alfonso Triana Perez
             <br/>
-            🧑‍💻🤔
+            🧑‍💻🤔📝
        </td>
    </tr>
 </table>
