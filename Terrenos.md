@@ -33,3 +33,11 @@ De esta forma, el valor máximo del fitness es el porciento requerido por el usu
 En el proceso de selección se escogen los dos miembros de la población con mayor fitness.
 
 #### Mezcla
+
+La mezcla de los progenitores para producir el próximo miembro de la población se realiza con la suma de los progenitores. 
+
+#### Mutación
+
+Una vez obtenido el próximo miembro se realizan mutaciones al mismo. Se genera un nuevo terreno `t` para utilizar en la mutación. Se tienen definidas dos mutaciones, en dependencia del porciento de elevaciones deseado por el usuario.
+
+- Si ese porciento es superior a 0.4 entonces a cada posición por encima del nivel del mar se cambia por lo siguiente:
