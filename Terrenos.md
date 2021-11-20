@@ -28,3 +28,8 @@ La función fitness en este caso se define como sigue:
 
 De esta forma, el valor máximo del fitness es el porciento requerido por el usuario.
 
+#### Selección 
+
+En el proceso de selección se escogen los dos miembros de la población con mayor fitness.
+
+#### Mezcla
