@@ -40,4 +40,6 @@ La mezcla de los progenitores para producir el próximo miembro de la población
 
 Una vez obtenido el próximo miembro se realizan mutaciones al mismo. Se genera un nuevo terreno `t` para utilizar en la mutación. Se tienen definidas dos mutaciones, en dependencia del porciento de elevaciones deseado por el usuario.
 
-- Si ese porciento es superior a 0.4 entonces a cada posición por encima del nivel del mar se cambia por lo siguiente:
+- Si ese porciento es inferior a 0.4 entonces a cada posición por encima del nivel del mar se cambia por `h[i][j] - w * (t[i][j] + h[i][j])` donde `w = h[i][j] - self.__sea__|
+- Si el porciento es superior a 0.4 entonces la mutación es `h - 1.5 * t`
+
