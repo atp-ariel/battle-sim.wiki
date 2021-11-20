@@ -14,6 +14,9 @@ Los algoritmos genéticos comienzan a partir de una población inicial. En este 
 
 Entonces se genera una población de tamaño `poblation_size`, ejecutando `poblation_size` veces el algoritmo de Perlin.
 
-#### Función de fitness
+#### Función fitness
 
 A cada miembro de la población se le asocia una puntuación denominada `fitness`, que representa qué tan bueno es el miembro de la población, o sea, cuán cerca del porciento de elevaciones está el miembro de la población.
+
+La función fitness en este caso se define como sigue:
+
